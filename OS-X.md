@@ -5,6 +5,8 @@ Prerequisites:
 #### Install depends vom console
 
 Installing command-line tools:
+
+http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/
 ```bash
 xcode-select --install
 ```
