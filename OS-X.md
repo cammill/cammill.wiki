@@ -2,6 +2,23 @@
 Prerequisites:
 * XCode, including XCode command-line tools.
 
+#### Install depends vom console
+
+Installing command-line tools:
+```bash
+xcode-select --install
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+Installing Homebrew:
+```bash
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+Installing xquartz:
+```bash
+brew update
+brew install Caskroom/cask/xquartz
+```
+
 #### Mac OS X (10.9)
 
 (assumes [Homebrew](http://brew.sh/) is already installed)
