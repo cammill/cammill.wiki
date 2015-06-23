@@ -1,3 +1,5 @@
+For related issues see: [OS X](https://github.com/cammill/cammill/labels/OS%20X) [Linux](https://github.com/cammill/cammill/labels/Linux) [Windows](https://github.com/cammill/cammill/labels/Windows)
+
 ### Building for Mac OS X
 Prerequisites:
 * XCode, including XCode command-line tools.
