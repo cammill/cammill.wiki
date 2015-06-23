@@ -6,7 +6,7 @@ The intended pronounciation is: **CAM - MILL**.
 
 ## Import
 
-### I'm getting "Unsupported DXF Entity" warnings when importing DXF files, what does that mean?
+### I'm getting warnings when importing DXF files, what does that mean?
 
 DXF import sometimes produces warning messages like ```dxf: ### TOO MANY LINES ##```. This means the DXF file is using features that the CAMmill importer does not handle.
 
