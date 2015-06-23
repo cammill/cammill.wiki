@@ -1,5 +1,3 @@
-## CAMmill Building HOWTO
-
 ### Building for Mac OS X
 Prerequisites:
 * XCode, including XCode command-line tools.
