@@ -2,7 +2,7 @@
 Prerequisites:
 * XCode, including XCode command-line tools.
 
-#### Install depends vom console
+#### Install depends
 
 Installing command-line tools:
 
