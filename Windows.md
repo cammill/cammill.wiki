@@ -1,5 +1,9 @@
 #### Cross-Compile Windows (32 Bit) under Linux
 
+```bash
+apt-get install help2man bison flex gperf ruby scons nsis intltool
+```
+
 Compile and install [mxe](http://mxe.cc/):
 ```bash
 cd /usr/src
