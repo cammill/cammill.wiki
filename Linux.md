@@ -11,10 +11,11 @@ cd cammill
 make clean all
 ./cammill test.dxf
 ```
-Generate installer-package ```cammill_0.9_i386.deb```:
+Generate installer-package ```cammill_0.9_i386.deb``` / ```cammill_0.9_amd64.deb```:
 ```
 make package 
-dpkg -i packages/cammill_0.9_i386.deb
+dpkg -i packages/cammill_0.9_i386.deb  # on i386
+dpkg -i packages/cammill_0.9_amd64.deb # on amd64
 ```
 
 ### Compilation
