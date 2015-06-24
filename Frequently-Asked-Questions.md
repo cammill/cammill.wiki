@@ -16,6 +16,14 @@ Extensions -> Modify Path -> Flatten Beziers
 ```
 The value given in the dialog will determine the length of the line segments. Lower values will produce smoother results, but also much more line segments. As export file format, use "Desktop Cutting Plotter (AutoCAD DXF R14)".
 
+### How is Batch-Mode supposed to work?
+
+```bash
+./cammill -bm 1 test.dxf
+```
+
+see [[Commandline Arguments]] for more options.
+
 ## Errors
 
 ...
