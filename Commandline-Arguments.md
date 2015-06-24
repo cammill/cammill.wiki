@@ -40,7 +40,7 @@ cammill [OPTIONS] FILE
 | -hu | 0/1 |  Holding-Tabs-Activate | using holding-tabs |
 | -tg | 0/1 |  Holding-Tabs-Show Grid | show tab-grid |
 | -htd | DOUBLE |  Holding-Tabs-Depth | depth of the holding-tabs |
-| -htl | DOUBLE |  Holding-Tabs-Lenght | lenght of the holding-tabs |
+| -htl | DOUBLE |  Holding-Tabs-Length | length of the holding-tabs |
 | -htt | 0/1 |  Holding-Tabs-Triangle-Type | type of the holding-tabs |
 | -ht | 0/1 |  Holding-Tabs-On Open | holding-tabs on open contours |
 | -hti | 0/1 |  Holding-Tabs-On Inside | holding-tabs on inside-contours |
