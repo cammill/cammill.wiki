@@ -14,10 +14,15 @@ pkg install packages/cammill-freebsd-0.9.tgz
 ```
 
 #### NetBSD (6.1)
+Install some common ssl root certs, see http://www.cambus.net/installing-ca-certificates-on-netbsd/:
+```bash
+pkgin install mozilla-rootcerts
+mozilla-rootcerts install
+```
 
 ```bash
 pkgin install git gcc49 pkg-config freeglut gtksourceview2 gtkglext lua51
-env GIT_SSL_NO_VERIFY=true git clone https://github.com/cammill/cammill
+git clone https://github.com/cammill/cammill
 cd cammill/
 gmake TARGET=NETBSD clean all
 ./cammill test.dxf
