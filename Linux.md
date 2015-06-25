@@ -1,5 +1,5 @@
 #### Debian (Wheezy/Jessie), Ubuntu (14.04/15.04)
-Install build depdendencies:
+Install build dependencies:
 ```bash
 sudo apt-get install clang libgtkglext1-dev libgtksourceview2.0-dev liblua5.1-0-dev freeglut3-dev libglu1-mesa-dev libgtk2.0-dev libgvnc-1.0-dev libg3d-dev help2man lintian
 ```
@@ -19,7 +19,7 @@ sudo dpkg -i packages/cammill_0.9_amd64.deb # on amd64
 ```
 
 #### openSUSE (13.2)
-Install build depdendencies:
+Install build dependencies:
 ```bash
 sudo zypper install libgtk-2_0-0 libgtkglext-x11-1_0-0 libgtksourceview-2_0-0 git freeglut-devel lua51-devel make clang gtk2-devel gtkglext-devel gtksourceview2-devel gcc
 ```
