@@ -14,22 +14,26 @@ make clean all
 Generate and install Debian package:
 ```
 sudo make package 
-sudo dpkg -i packages/cammill_0.9_i386.deb  # on i386
-sudo dpkg -i packages/cammill_0.9_amd64.deb # on amd64
+sudo dpkg -i packages/cammill_*.deb
 ```
 
 #### openSUSE (13.2)
 Install build dependencies:
 ```bash
-sudo zypper install libgtk-2_0-0 libgtkglext-x11-1_0-0 libgtksourceview-2_0-0 git freeglut-devel lua51-devel make clang gtk2-devel gtkglext-devel gtksourceview2-devel gcc
+sudo zypper install libgtk-2_0-0 libgtkglext-x11-1_0-0 libgtksourceview-2_0-0 git freeglut-devel lua51-devel make clang gtk2-devel gtkglext-devel gtksourceview2-devel gcc rpm-build
 ```
 Build and run CAMmill:
 ```bash
 cd /usr/src
 git clone https://github.com/cammill/cammill.git
 cd cammill
-make TARGET=SUSE clean all
+make clean all
 ./cammill test.dxf
+```
+Generate and install RPM package:
+```
+sudo make package 
+sudo dpkg -i packages/cammill-*.rpm
 ```
 
 
