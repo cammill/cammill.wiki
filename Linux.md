@@ -33,7 +33,7 @@ make clean all
 Generate and install RPM package:
 ```
 sudo make package 
-sudo dpkg -i packages/cammill-*.rpm
+sudo rpm -i packages/cammill-*.rpm
 ```
 
 
