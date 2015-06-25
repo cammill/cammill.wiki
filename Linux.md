@@ -36,7 +36,7 @@ sudo make package
 sudo rpm -i packages/cammill-*.rpm
 ```
 
-#### Fedora (22)
+#### Fedora (22), Centos (7)
 Install build dependencies:
 ```bash
 sudo yum install gtkglext-devel gtksourceview2-devel lua-devel freeglut-devel make clang gcc gtk+-devel rpm-build git
