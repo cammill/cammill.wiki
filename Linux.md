@@ -14,7 +14,26 @@ make clean all
 Generate and install Debian package:
 ```
 sudo make package 
-sudo dpkg -i packages/Ubuntu/15.04/amd64/cammill_0.9_amd64.deb # or similar
+sudo dpkg -i packages/*/*/amd64/cammill_*.deb # or similar
+```
+
+#### Arch Linux (2014-07)
+Install build dependencies:
+```bash
+sudo pacman -S mesa-libgl gtk2 gtkglext gtksourceview2 git freeglut pkg-config lua51 make clang gcc libunistring glib2 wget
+```
+Build and run CAMmill:
+```bash
+cd /usr/src
+git clone https://github.com/cammill/cammill.git
+cd cammill
+make clean all
+./cammill test.dxf
+```
+Generate and install package:
+```
+sudo make package 
+sudo pacman -U packages/Arch-Linux/*/*/cammill-*.pkg.tar.xz # or similar
 ```
 
 #### openSUSE (13.2)
