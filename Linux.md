@@ -14,7 +14,7 @@ make clean all
 Generate and install Debian package:
 ```
 sudo make package 
-sudo dpkg -i packages/cammill_*.deb
+sudo dpkg -i packages/Ubuntu/15.04/amd64/cammill_0.9_amd64.deb # or similar
 ```
 
 #### openSUSE (13.2)
@@ -33,7 +33,7 @@ make clean all
 Generate and install RPM package:
 ```
 sudo make package 
-sudo rpm -i packages/cammill-*.rpm
+sudo rpm -i packages/cammill-*.rpm # or similar
 ```
 
 #### Fedora (22), Centos (7)
@@ -52,7 +52,7 @@ make clean all
 Generate and install RPM package:
 ```
 sudo make package 
-sudo rpm -i packages/cammill-*.rpm
+sudo rpm -i packages/cammill-*.rpm # or similar
 ```
 
 ### Compilation
