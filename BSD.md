@@ -5,7 +5,7 @@ pkg install git gmake pkgconf gettext freeglut gtkglext gtksourceview2 lua51
 git clone https://github.com/cammill/cammill
 cd cammill/
 gmake TARGET=FREEBSD clean all
-./cammill test.dxf
+bin/cammill share/doc/cammill/examples/test-minimal.dxf
 ```
 Generate installer-package ```cammill-freebsd-0.9.tgz```:
 ```
@@ -14,7 +14,7 @@ pkg install packages/cammill-freebsd-0.9.tgz
 ```
 
 #### NetBSD (6.1)
-Install some common ssl root certs, see http://www.cambus.net/installing-ca-certificates-on-netbsd/:
+Install common SSL root certs, see http://www.cambus.net/installing-ca-certificates-on-netbsd/:
 ```bash
 pkgin install mozilla-rootcerts
 mozilla-rootcerts install
@@ -25,7 +25,7 @@ pkgin install git gcc49 pkg-config freeglut gtksourceview2 gtkglext lua51
 git clone https://github.com/cammill/cammill
 cd cammill/
 gmake TARGET=NETBSD clean all
-./cammill test.dxf
+bin/cammill share/doc/cammill/examples/test-minimal.dxf
 ```
 
 #### OpenBSD (5.7)
@@ -35,7 +35,7 @@ pkg_add git gcc gmake freeglut gtk+ gtksourceview gtkglext lua
 git clone https://github.com/cammill/cammill
 cd cammill/
 gmake TARGET=OPENBSD clean all
-./cammill test.dxf
+bin/cammill share/doc/cammill/examples/test-minimal.dxf
 ```
 
 ### Compilation
