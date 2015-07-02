@@ -9,7 +9,7 @@ cd /usr/src
 git clone https://github.com/cammill/cammill.git
 cd cammill
 make clean all
-./cammill test.dxf
+./bin/cammill share/doc/cammill/examples/test.dxf
 ```
 Generate and install Debian package:
 ```
@@ -28,7 +28,7 @@ cd /usr/src
 git clone https://github.com/cammill/cammill.git
 cd cammill
 make clean all
-./cammill test.dxf
+./bin/cammill share/doc/cammill/examples/test.dxf
 ```
 Generate and install package:
 ```
@@ -47,7 +47,7 @@ cd /usr/src
 git clone https://github.com/cammill/cammill.git
 cd cammill
 make clean all
-./cammill test.dxf
+./bin/cammill share/doc/cammill/examples/test.dxf
 ```
 Generate and install RPM package:
 ```
@@ -66,7 +66,7 @@ cd /usr/src
 git clone https://github.com/cammill/cammill.git
 cd cammill
 make clean all
-./cammill test.dxf
+./bin/cammill share/doc/cammill/examples/test.dxf
 ```
 Generate and install RPM package:
 ```
