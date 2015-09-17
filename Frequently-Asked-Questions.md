@@ -1,9 +1,5 @@
 ## General
 
-### How is CAMmill pronounced?
-
-The intended pronounciation is: **CAM - MILL**.
-
 ## Import
 
 ### I'm getting warnings when importing DXF files, what does that mean?
