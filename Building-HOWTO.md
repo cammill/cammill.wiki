@@ -2,8 +2,8 @@ For related issues see: [OS X](https://github.com/cammill/cammill/labels/OS%20X)
 
 * [Linux Building HOWTO](Linux)
 * [OS-X Building HOWTO](OS-X)
-* [Windows Building HOWTO](Windows)
 * [BSD Building HOWTO](BSD)
+* [Windows Building HOWTO](Windows)
 
 ### Compilation
 
