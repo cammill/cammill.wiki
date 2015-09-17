@@ -19,7 +19,7 @@ sudo dpkg -i packages/*/*/amd64/cammill_*.deb # or similar
 
 #### Arch Linux (2014-07)
 
-As of 2015-08-11 there's a Arch Linux user repository, see: https://aur.archlinux.org/packages/cammill-git/
+As of 2015-08-11 there's an Arch Linux user repository, see: https://aur.archlinux.org/packages/cammill-git/
 
 Install build dependencies:
 ```bash
