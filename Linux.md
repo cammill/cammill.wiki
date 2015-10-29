@@ -17,9 +17,9 @@ sudo make package
 sudo dpkg -i packages/*/*/amd64/cammill_*.deb # or similar
 ```
 
-#### Arch Linux (2014-07)
+#### Arch Linux
 
-As of 2015-08-11 there's an Arch Linux user repository, see: https://aur.archlinux.org/packages/cammill-git/
+Packages for CAMmill's [latest release](https://aur.archlinux.org/packages/cammill/) and [developement build](https://aur.archlinux.org/packages/cammill-git/) are available in the AUR. You may also build CAMmill, or generate a CAMmill package by hand.
 
 Install build dependencies:
 ```bash
@@ -33,7 +33,7 @@ cd cammill
 make clean all
 ./bin/cammill share/doc/cammill/examples/test.dxf
 ```
-Generate and install package:
+Generate and install the package:
 ```
 sudo make package 
 sudo pacman -U packages/Arch-Linux/*/*/cammill-*.pkg.tar.xz # or similar
