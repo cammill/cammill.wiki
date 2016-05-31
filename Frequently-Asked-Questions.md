@@ -18,9 +18,3 @@ cammill -bm 1 test.dxf > test.ngc
 ```
 
 run ```cammill -h```, ```man cammill``` or look into [[Commandline Arguments]] for more details.
-
-## Working with the source code
-
-### HOWTO update the source code to the latest git version
-
-run ```make pull``` in the cammill/ directory. This does a ```git pull --rebase```.
