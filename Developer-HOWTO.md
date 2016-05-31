@@ -1,3 +1,9 @@
+## Working with git
+
+### update the source code to the latest git version
+
+run ```make pull``` in the ```cammill/``` directory. This does a ```git pull --rebase```.
+
 ### Creating a new release
 
 Create a tag and push the tag to origin:
