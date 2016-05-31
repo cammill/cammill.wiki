@@ -1,7 +1,8 @@
-* [Linux Building HOWTO](Linux)
-* [OS-X Building HOWTO](OS-X)
-* [BSD Building HOWTO](BSD)
-* [Windows Building HOWTO](Windows)
+
+* [Build on Linux](Linux)
+* [Build on OS-X](OS-X)
+* [Build on BSD](BSD)
+* [Build on Windows](Windows)
 
 For related issues see: [OS X](https://github.com/cammill/cammill/labels/OS%20X), [Linux](https://github.com/cammill/cammill/labels/Linux), [BSD](https://github.com/cammill/cammill/labels/BSD), [Windows](https://github.com/cammill/cammill/labels/Windows).
 
