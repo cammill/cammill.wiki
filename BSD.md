@@ -40,6 +40,4 @@ bin/cammill share/doc/cammill/examples/test-minimal.dxf
 
 ### Compilation
 
-If you had problems compiling from source, raise a new issue in the [issue tracker on the github page](https://github.com/cammill/cammill/issues).
-
-For related issues see: [BSD](https://github.com/cammill/cammill/labels/BSD)
+If you had problems compiling from source, raise a new issue in the [issue tracker on the github page](https://github.com/cammill/cammill/issues). For related issues see: [BSD](https://github.com/cammill/cammill/labels/BSD)
