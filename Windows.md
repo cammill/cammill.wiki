@@ -27,6 +27,4 @@ wine packages/cammill-installer.exe
 
 ### Compilation
 
-If you had problems compiling from source, raise a new issue in the [issue tracker on the github page](https://github.com/cammill/cammill/issues).
-
-For related issues see: [Windows](https://github.com/cammill/cammill/labels/Windows).
+If you had problems compiling from source, raise a new issue in the [issue tracker on the github page](https://github.com/cammill/cammill/issues). For related issues see: [Windows](https://github.com/cammill/cammill/labels/Windows).
