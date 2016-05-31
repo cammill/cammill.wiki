@@ -1,5 +1,5 @@
 
-cammill [OPTIONS] FILE
+```usage: cammill [OPTIONS] FILE```
 
 | Argument      | Type  | Name     | Comment  |
 | ------------- |-------|----------|---------|
