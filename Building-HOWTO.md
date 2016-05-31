@@ -4,7 +4,7 @@
 * [Build on BSD](BSD)
 * [Build on Windows](Windows)
 
-For related issues see: [OS X](https://github.com/cammill/cammill/labels/OS%20X), [Linux](https://github.com/cammill/cammill/labels/Linux), [BSD](https://github.com/cammill/cammill/labels/BSD), [Windows](https://github.com/cammill/cammill/labels/Windows).
+For related issues see: [Linux](https://github.com/cammill/cammill/labels/Linux), [OS X](https://github.com/cammill/cammill/labels/OS%20X), [BSD](https://github.com/cammill/cammill/labels/BSD), [Windows](https://github.com/cammill/cammill/labels/Windows).
 
 #### Compilation
 
