@@ -8,7 +8,7 @@ Build and run CAMmill:
 cd /usr/src
 git clone https://github.com/cammill/cammill.git
 cd cammill
-make clean all
+make -j$(nproc) clean all
 ./bin/cammill share/doc/cammill/examples/test.dxf
 ```
 Generate and install Debian package:
