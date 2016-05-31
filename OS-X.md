@@ -42,6 +42,4 @@ make TARGET=OSX clean all
 
 ### Compilation
 
-If you had problems compiling from source, raise a new issue in the [issue tracker on the github page](https://github.com/cammill/cammill/issues).
-
-For related issues see: [OS X](https://github.com/cammill/cammill/labels/OS%20X)
+If you had problems compiling from source, raise a new issue in the [issue tracker on the github page](https://github.com/cammill/cammill/issues). For related issues see: [OS X](https://github.com/cammill/cammill/labels/OS%20X)
