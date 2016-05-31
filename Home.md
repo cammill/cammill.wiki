@@ -1,8 +1,6 @@
-## Overview
+* [Frequently Asked Questions](Frequently Asked Questions)
 
-* [FAQ](Frequently Asked Questions)
-
-### Build
+#### Build
 
 Select your OS:
 * [Build on Linux](Linux)
@@ -10,5 +8,6 @@ Select your OS:
 * [Build on Windows](Windows)
 * [Build on BSD](BSD)
 
-### CAMmill usage
+#### CAMmill usage
+
 * [Commandline Arguments](Commandline Arguments)
