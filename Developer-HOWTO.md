@@ -1,6 +1,6 @@
 ### Working with git
 
-* update the source code to the latest git version:
+* Update the source code to the latest git version:
 
   run ```make pull``` in the ```cammill/``` directory. This does a ```git pull --rebase```.
 
