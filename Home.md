@@ -2,11 +2,13 @@
 
 #### Build
 
-Select your OS:
+Select your Operating System:
 * [Build on Linux](Linux)
 * [Build on Mac OS-X](OS-X)
 * [Build on Windows](Windows)
 * [Build on BSD](BSD)
+
+[Raise a new issue](https://github.com/cammill/cammill/issues) if you had problems compiling from source.
 
 #### CAMmill usage
 
