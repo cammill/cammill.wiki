@@ -79,6 +79,4 @@ sudo rpm -i packages/cammill-*.rpm # or similar
 
 ### Compilation
 
-If you had problems compiling from source, raise a new issue in the [issue tracker on the github page](https://github.com/cammill/cammill/issues).
-
-For related issues see: [Linux](https://github.com/cammill/cammill/labels/Linux)
+If you had problems compiling from source, raise a new issue in the [issue tracker on the github page](https://github.com/cammill/cammill/issues). For related issues see: [Linux](https://github.com/cammill/cammill/labels/Linux)
