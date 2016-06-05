@@ -1,3 +1,13 @@
+#### Build and run with Docker
+
+If you have [Docker](https://www.docker.com/) installed, run:
+```bash
+git clone https://github.com/cammill/cammill.git
+cd cammill
+make docker-build
+make docker-run
+```
+
 #### Debian (Wheezy/Jessie), Ubuntu (14.x/15.x/16.04), ElementaryOS (freya)
 Install build dependencies:
 ```bash
