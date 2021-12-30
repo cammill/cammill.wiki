@@ -2,7 +2,8 @@
 
 If you have [Docker](https://www.docker.com/) installed, run:
 ```bash
-git clone https://github.com/cammill/cammill.git
+sudo apt -y install gh
+gh repo clone cammill/cammill
 cd cammill
 make docker-build
 make docker-run
@@ -15,8 +16,8 @@ sudo apt-get install clang libgtkglext1-dev libgtksourceview2.0-dev liblua5.1-0-
 ```
 Build and run CAMmill:
 ```bash
-cd /usr/src
-git clone https://github.com/cammill/cammill.git
+sudo apt -y install gh
+gh repo clone cammill/cammill
 cd cammill
 make -j$(nproc) clean all
 ./bin/cammill share/doc/cammill/examples/test.dxf
@@ -33,12 +34,11 @@ Packages for CAMmill's [latest release](https://aur.archlinux.org/packages/cammi
 
 Install build dependencies:
 ```bash
-sudo pacman -S mesa-libgl gtk2 gtkglext gtksourceview2 git freeglut pkg-config lua51 make clang gcc libunistring glib2 wget
+sudo pacman -S mesa-libgl gtk2 gtkglext gtksourceview2 gh git freeglut pkg-config lua51 make clang gcc libunistring glib2 wget
 ```
 Build and run CAMmill:
 ```bash
-cd /usr/src
-git clone https://github.com/cammill/cammill.git
+gh repo clone cammill/cammill
 cd cammill
 make clean all
 ./bin/cammill share/doc/cammill/examples/test.dxf
@@ -56,8 +56,7 @@ sudo zypper install libgtk-2_0-0 libgtkglext-x11-1_0-0 libgtksourceview-2_0-0 gi
 ```
 Build and run CAMmill:
 ```bash
-cd /usr/src
-git clone https://github.com/cammill/cammill.git
+gh repo clone cammill/cammill
 cd cammill
 make clean all
 ./bin/cammill share/doc/cammill/examples/test.dxf
@@ -75,7 +74,6 @@ sudo yum install gtkglext-devel gtksourceview2-devel lua-devel freeglut-devel ma
 ```
 Build and run CAMmill:
 ```bash
-cd /usr/src
 git clone https://github.com/cammill/cammill.git
 cd cammill
 make clean all
