@@ -8,7 +8,7 @@ Select your Operating System:
 * [Build on Windows](Windows)
 * [Build on BSD](BSD)
 
-[Raise a new issue](https://github.com/cammill/cammill/issues) if you had problems compiling from source.
+Please [raise a new issue](https://github.com/cammill/cammill/issues) if you had problems compiling from source.
 
 #### CAMmill usage
 
