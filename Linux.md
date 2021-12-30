@@ -2,7 +2,6 @@
 
 If you have [Docker](https://www.docker.com/) installed, run:
 ```bash
-sudo apt -y install gh
 gh repo clone cammill/cammill
 cd cammill
 make docker-build
