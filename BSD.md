@@ -1,4 +1,4 @@
-#### FreeBSD (10.0)
+#### FreeBSD (10.0 - 13.1)
 
 ```bash
 pkg install git gmake pkgconf gettext freeglut gtkglext gtksourceview2 lua51
